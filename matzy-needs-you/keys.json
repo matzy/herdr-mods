@@ -1,0 +1,14 @@
+{
+  "global": {
+    "alt-n": "matzy-needs-you.next",
+    "alt-shift-n": "matzy-needs-you.prev",
+    "alt-q": "matzy-needs-you.cancel"
+  },
+  "mod:matzy-needs-you": {
+    "alt-down": "matzy-needs-you.down",
+    "alt-up": "matzy-needs-you.up",
+    "alt-j": "matzy-needs-you.down",
+    "alt-k": "matzy-needs-you.up",
+    "alt-p": "matzy-needs-you.up"
+  }
+}

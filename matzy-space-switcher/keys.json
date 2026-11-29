@@ -1,0 +1,6 @@
+{
+  "global": {
+    "ctrl-tab": "matzy-space-switcher.next",
+    "ctrl-shift-tab": "matzy-space-switcher.prev"
+  }
+}
